@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+h1 {
+    font-size: 20rem;
+}
+}
+
+@layer utilities {
+    #toggle:checked + label div.toggle-circle {
+        @apply translate-x-3;
+     }
+}
